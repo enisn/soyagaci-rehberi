@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+
+# Belgelerde T.C. kimlik numarası, adres ve yaşayan kişilerin bilgileri olabilir.
+# Bu yüzden belge görüntüleri ve ses kayıtları git'e girmez; ayrıca yedekleyin.
+arastirma/**/belgeler/*
+!arastirma/**/belgeler/.gitkeep
+!arastirma/**/belgeler/*.md
+*.mp3
+*.m4a
+*.wav
+*.ogg
+*.opus
