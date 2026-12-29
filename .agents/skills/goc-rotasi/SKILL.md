@@ -9,7 +9,7 @@ Sıra şudur: göç edeni tanı, köyü kesinleştir, Türkiye'deki göç belges
 
 ## 1. Göç edeni tanı
 
-Göç kesin değilse bunu netleştirmeden kuruma yönlendirme. Bir aile büyüğüyle görüşülecekse beklemeden aşağıdakilerin hepsini o listeye koy. Şu bilgileri topla ve `DURUM.md` dosyasına yaz:
+Göç kesin değilse soruyu koşullu cevapla: "Mübadilse ilk durak Devlet Arşivleri olur, başvurmadan önce şunlar gerekiyor." Kurumu söyle, dilekçeyi beklet. Bir aile büyüğüyle görüşülecekse beklemeden aşağıdakilerin hepsini o listeye koy. Şu bilgileri topla ve `DURUM.md` dosyasına yaz:
 
 | Bilgi | Zorunlu mu |
 |---|---|
@@ -17,6 +17,7 @@ Göç kesin değilse bunu netleştirmeden kuruma yönlendirme. Bir aile büyüğ
 | Onun babasının adı | Evet |
 | Geldiği yer | Evet |
 | Yanında gelenler ve ilk yerleştikleri yer | Evet |
+| Soyadı veya sülale adı | Yurt dışı kayıt için |
 | Yıl veya olay (93 Harbi, Balkan Savaşı, mübadele, 1950-51, 1989) | Aramayı daraltır |
 | Orada kullandığı veya değiştirilen adı | Yurt dışı kayıt için |
 
@@ -27,7 +28,7 @@ Göç kesin değilse bunu netleştirmeden kuruma yönlendirme. Bir aile büyüğ
 1. Aynı veya benzer adlı bütün yer adaylarını listele.
 2. Her adayın eski ve yeni adlarını, farklı alfabelerdeki yazımlarını ve dönem dönem bağlı olduğu idareyi çıkar. İnternetin varsa kaynağını yaz.
 3. Adayları ayıracak soruyu bul: yakındaki kasaba, komşu köy, nehir, kaza adı.
-4. Tek aday kalmadıysa hepsini `adaylar/` altında tut.
+4. Tek aday kalmadıysa hepsini `DURUM.md` içindeki açık sorulara yaz.
 
 Yer adı bazen köyü değil, bütün kazayı anlatır. Coğrafi uyum ailenin orada yaşadığını kanıtlamaz.
 
@@ -39,7 +40,9 @@ Köprü belge, göç edenin eski yerini ve babasını resmî olarak gösterir. H
 
 [kurumlar.md](kurumlar.md) içinde ülkenin bölümünü oku; orada doğrulanmış bilgiyi yeniden araştırma, yalnız başvurudan hemen önce sayfanın hâlâ geçerli olduğuna bak. Ülke veya kayıt türü orada yoksa aşağıdaki yolla araştır. En yakın tarihli, bilgisi en tam kişiyle başla; kayıttaki anne-babaya göre bir kuşak geri git.
 
-Başvuru metnini o ülkenin dilinde ve Türkçesiyle birlikte hazırla. İçinde şunlar olsun: kişinin adı ve yazım biçimleri, yaklaşık tarih, anne-baba ve eş adı, köyün bütün adları, istenen kayıt türü, başvuranla yakınlığı, ücret ve gereken belge sorusu. Göndermeden önce onay al.
+Başvuru metnini o ülkenin dilinde ve Türkçesiyle birlikte hazırla. İçinde şunlar olsun: kişinin adı ve yazım biçimleri, yaklaşık tarih, anne-baba ve eş adı, köyün bütün adları, istenen kayıt türü, başvuranla yakınlığı, ücret ve gereken belge sorusu. Metni `arastirma/basvurular/` altına kaydet.
+
+Kullanıcı metni erken isterse taslağı hazırla, köşeli parantezle boş kalan yerleri göster ve hangi bilgi gelmeden gönderilmeyeceğini yaz. Göndermeden önce onay al.
 
 ## Listede olmayan kurumu araştırmak
 

@@ -5,7 +5,8 @@ Bu klasörde bir kişinin kendi ailesinin soyağacını ve kökenini araştırma
 ## Her oturumun başında
 
 1. `arastirma/DURUM.md` dosyasını oku.
-2. "Son güncelleme" boşsa `arastirmaya-basla` skill'ini uygula. Doluysa ve kullanıcı belirli bir şey istemediyse nerede kalındığını kısaca hatırlat, sıradaki adımdan devam et. Belirli bir şey istediyse doğrudan onu yap.
+2. Kullanıcı belirli bir şey istediyse önce onu yap. İstemediyse: dosya boşsa `arastirmaya-basla` skill'ini uygula, doluysa nerede kalındığını kısaca hatırlat ve sıradaki adımdan devam et.
+3. "Temel adımlar" listesinde işaretsiz olan varsa sırası gelince `arastirmaya-basla` skill'iyle tamamla. Araştırma ortadan başlamış olsa da tanışma ve e-Devlet atlanmaz.
 
 ## Skill'ler
 
@@ -61,8 +62,9 @@ Her bilgiye etiket, kaynak ve tarih yaz. Aşağıdaki klasörler `arastirma/anne
 
 ## Kayıt düzeni
 
-- Anne ve baba kolu ayrı klasörlerdedir: `arastirma/anne/`, `arastirma/baba/`. Birinin varsayımını ötekine taşıma.
+- Anne ve baba kolu ayrı klasörlerdedir: `arastirma/anne/`, `arastirma/baba/`. Birinin varsayımını ötekine taşıma. Kişinin kolu belli değilse sor; öğrenene kadar `DURUM.md` içindeki "Kolu belli olmayanlar" tablosunda tut.
 - Yeni kayıtları `sablonlar/` içindeki örneklere göre oluştur. Kullanıcının kendi bildiklerini "Sözlü" etiketiyle doğrudan `DURUM.md` dosyasına yaz.
 - Belge künyesini `belgeler/` içine, görüntünün yanına `.md` olarak yaz; künyeler git'e girer, görüntüler girmez.
+- Dilekçe ve başvuru metinlerini `arastirma/basvurular/YYYY-AA-GG-<kurum>.md` olarak kaydet; en üste durumunu yaz: taslak, eksik bilgi bekliyor, gönderildi, cevap geldi. T.C. kimlik numarası, adres ve imza yerini boş bırak.
 - `DURUM.md` bütün etiketleriyle genel özettir. `sonuclar/soy-zinciri.md` yalnız belgeli kuşakları tutar; ikisi ayrışırsa belgeye bak.
 - Her oturumda öğrenilenleri aynı oturumda yaz ve `DURUM.md` dosyasını güncelle.

@@ -15,7 +15,7 @@ Amaç: e-Devlet'teki kaydın her kolda nerede tıkandığını bulmak ve yaşaya
 2. Ailede başka bir ülkeden veya bölgeden göç anlatılır mı?
 3. Hayattaki en yaşlı akraban kim, onunla ne zaman konuşabilirsin?
 
-Cevap gelince `arastirma/DURUM.md` dosyasını doldur. Üçüncü sorunun cevabı varsa görüşmeyi planlat ve `aile-gorusmesi` skill'ine geç; e-Devlet bunu beklemez, ikisi birlikte yürür.
+Cevap gelince `arastirma/DURUM.md` dosyasını doldur ve biten temel adımı işaretle. Üçüncü sorunun cevabı varsa görüşmeyi planlat ve `aile-gorusmesi` skill'ine geç; e-Devlet bunu beklemez, ikisi birlikte yürür.
 
 ## 2. e-Devlet
 

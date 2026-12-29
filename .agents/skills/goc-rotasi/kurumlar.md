@@ -33,6 +33,7 @@
 
 - ✅ İki form da T.C. kimlik numarası ister; kullanıcı kendisi yazar. Form veya aynı bilgileri içeren bir yazı gönderilir: Gayret Mahallesi 95. Sokak No:3, 06170 Yenimahalle/Ankara, dab@devletarsivleri.gov.tr.
 - ✅ Eksik bilgiyle arama yapılmaz. Kayıtların hepsi arşive devredilmediği için sonuç garanti değildir. Muhacir ve iskân kayıtlarının onaylı sureti kişinin kendisine, mirasçısına veya vekiline ücretsizdir.
+- ❓ Arşivde kayıt çıkmazsa ailenin ilk yerleştiği ildeki iskân işlerinden sorumlu müdürlüğe sorulabilir. Hangi birimin baktığını teyit et.
 - 📚 Tasfiye talepnameleri eski yazıdır, kısa Türkçe özetleri vardır. Ad, baba adı, geldiği yer, meslek ve bırakılan malı içerir.
 
 ### Yer adları
@@ -43,7 +44,8 @@
 ## 2. Bulgaristan
 
 - ✅ Doğum, evlilik ve ölüm defterleri 1 Ocak 1893'te başlar. Belediye 130 yıl saklar, sonra bölge Devlet Arşivi'ne geçer. Daha yeni kayıt için köyün bağlı olduğu belediyenin nüfus birimine (ГРАО) yazılır. [Devlet Arşivi hizmetleri](https://www.archives.government.bg/32-%D0%A3%D1%81%D0%BB%D1%83%D0%B3%D0%B8_%D0%B8_%D0%B8%D0%B7%D0%BF%D0%BE%D0%BB%D0%B7%D0%B2%D0%B0%D0%BD%D0%B5-LM)
-- ✅ Talepte ad, soyad, yer ve tarih bulunmalı; eksik e-postalar işleme alınmaz.
+- ✅ Devlet Arşivi'ne yazılan talepte ad, soyad, yer ve tarih bulunmalı; eksik e-postalar işleme alınmaz.
+- ❓ Belediyeye başvuru yolu, yakınlık belgesi, çeviri veya apostil şartı ve ücret belediyeden belediyeye değişebilir. Köyün belediyesinin sitesinde ГРАО sayfasına bak; metinde bunları soru olarak yaz.
 - ❓ Onaylı suret, yurt dışındaki Bulgaristan vatandaşlarına ve mirasçılarına veriliyor. Vatandaşlığı olmadan göçenlerin torunları için kurala sor.
 - ❓ [Arşiv kataloğu (ISDA)](http://isda.archives.government.bg:84/FundSearch.aspx): adres resmî sayfada var, kontrol sırasında açılmadı.
 - Kayıt adları: `акт за раждане` doğum, `акт за граждански брак` evlilik, `акт за смърт` ölüm, `семеен регистър` aile kütüğü.

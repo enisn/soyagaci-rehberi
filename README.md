@@ -45,6 +45,7 @@ Aynı adı taşıyan birini bulmak akrabalık kanıtı değildir. Yer, tarih ve 
 ```text
 arastirma/
   DURUM.md          nerede kalındı, bilinen zincir, açık sorular
+  basvurular/       dilekçe ve başvuru taslakları
   anne/  baba/      her kol ayrı
     belgeler/       görüntüler ve ses kayıtları (git'e girmez, ayrıca yedekle)
     sozlu-tarih/    büyüklerin anlattıkları
